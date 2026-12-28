@@ -1,0 +1,34 @@
+{
+  "name": "Basabraj Biswas",
+  "tagline": "Aspiring Data Scientist & AI Enthusiast",
+  "role": "AI Intern at Conglomerate Business Solutions Pvt. Ltd.",
+  "gender": "Male",
+  "location": "Kolkata, India",
+  "monogram": "BB",
+  "mail": "basabrajbiswas04122001@gmail.com",
+  "phone": "+916290277566",
+  "photo": "photo.jpg",
+  "links": [
+    {
+      "label": "Portfolio",
+      "caption": "Projects and experience",
+      "url": "https://v0-basabraj-portfolio.vercel.app/",
+      "accent": "#6aa84f",
+      "accent2": "#93c47d"
+    },
+    {
+      "label": "LinkedIn",
+      "caption": "Let's connect",
+      "url": "https://www.linkedin.com/in/basabraj-biswas-544590332/",
+      "accent": "#4facfe",
+      "accent2": "#00f2fe"
+    },
+    {
+      "label": "GitHub",
+      "caption": "Code and repositories",
+      "url": "https://github.com/basabraj",
+      "accent": "#f1c232",
+      "accent2": "#ffd966"
+    }
+  ]
+}
